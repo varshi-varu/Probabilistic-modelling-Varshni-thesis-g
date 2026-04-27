@@ -575,7 +575,7 @@ with tab_val:
 
     # ── P5 Column ──────────────────────────────────────────────────────────
     with vc1:
-        c5 = _c(fi5); b5 = _b(fi5)
+        c5 = _fc(fi5); b5 = _bg(fi5)
         st.markdown(f"""
         <div style='background:{b5};border-left:6px solid {c5};border-radius:10px;
         padding:14px;text-align:center;margin-bottom:10px'>
